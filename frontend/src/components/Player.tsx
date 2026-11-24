@@ -126,7 +126,7 @@ export default function Player({
       <InfoSection>
         <UserCounter
           station={station}
-          label={(count) => `${count} LISTENING WITH YOU`}
+          label={(count) => count > 1 ? `${count - 1} LISTENING WITH YOU` : ""}
         />
       </InfoSection>
       <InfoSection>
